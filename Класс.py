@@ -25,5 +25,3 @@ elephant.make_sound('трубит')
 
 duck = Bird(2, 'белая', True)
 duck.make_sound('крякает')
-
-
