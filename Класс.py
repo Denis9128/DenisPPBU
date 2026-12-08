@@ -20,6 +20,7 @@ class Bird(Animal):
             print(f'Это не летающая {self.color} птица и она {sound}')
 
 
+
 elephant = Animal(4, 'черное')
 elephant.make_sound('трубит')
 
